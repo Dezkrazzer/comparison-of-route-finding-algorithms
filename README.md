@@ -492,6 +492,15 @@ Angka di bawah berasal dari run yang tercatat di [`src/results/environment.txt`]
 - Data peta: Dinas Perhubungan Kota Surakarta & Transport for Solo. Data koordinat: © OpenStreetMap contributors, [ODbL](https://opendatacommons.org/licenses/odbl/).
 - Kode dirilis di bawah [MIT License](LICENSE).
 
+### Anggota Kelompok
+
+| Nama | NIM |
+|---|---|
+| XXX | L0125XXX |
+| Lazuardi Akbar Imani | L0125105 |
+| XXX | L0125XXX |
+
+
 <div align="center">
 <sub>Kelompok 10 · Desain dan Analisis Algoritma · S1 Informatika · Universitas Sebelas Maret</sub>
 </div>
